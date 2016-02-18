@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.4
+**2016-Feb-18**
+
+Adds a call to log a user metric for the DCC version
+
 # v1.1.3
 Better handling of PythonQt import issues in Mari 2.x.
 
@@ -48,6 +53,8 @@ Initial release of the Mari engine
 - Hosts Shotgun apps within Mari and integrates Mari with the rest of your Texture pipeline
 - Exposes api methods on the engine object to easily create projects and import geometry and geometry versions in a Shotgun aware manner
 - Provides the usual Shotgun context management, setting the Work Area automatically when switching between Shotgun aware Mari projects
+
+
 
 
 
